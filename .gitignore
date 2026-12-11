@@ -40,6 +40,8 @@ GeneratedPluginRegistrant.m
 GeneratedPluginRegistrant.java
 GeneratedPluginRegistrant.swift
 build/
+.build/
+.swiftpm/
 .flutter-plugins
 
 .project
